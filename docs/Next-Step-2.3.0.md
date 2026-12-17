@@ -23,6 +23,10 @@ For manual changes use SQL scripts:
 
 ## Dependency Updates
 
+### Docker Base Image
+
+The Docker images are based on the updated Wultra base images `jre-semeru-25-liquibase-4_10` and `jre-semeru-25_9` with glibc security fixes. The new base image sets the JVM DNS cache TTL (`networkaddress.cache.ttl`) to 30 seconds, so DNS changes are picked up within 30 seconds. No action is required.
+
 ### JDBC Drivers
 
 The Docker images bundle updated JDBC drivers:
