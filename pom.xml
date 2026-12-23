@@ -85,9 +85,9 @@
         <logstash.version>9.0</logstash.version>
 
         <!--  Wultra dependencies  -->
-        <wultra-core.version>2.3.0-SNAPSHOT</wultra-core.version>
-        <powerauth.version>2.3.0-SNAPSHOT</powerauth.version>
-        <powerauth-crypto.version>2.3.0-SNAPSHOT</powerauth-crypto.version>
+        <wultra-core.version>2.3.0</wultra-core.version>
+        <powerauth.version>2.3.0</powerauth.version>
+        <powerauth-crypto.version>2.3.0</powerauth-crypto.version>
     </properties>
 
     <dependencyManagement>
